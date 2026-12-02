@@ -20,7 +20,7 @@
 
  My Skills
  
-My technical skills and knowledge will continue to grow as I learn.
+- My technical skills and knowledge will continue to grow as I learn.
 
  My Projects
 
