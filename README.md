@@ -1,8 +1,3 @@
-\<h1 align="center"> Eldana Dawit \</h1>
-
-\<h3 align="center">Aspiring Network Engineer | Technology Enthusiast\</h3>
-
-\<p align="center">  Connecting People Through Technology \</p>
 
  About Me
 -  My name is Eldana Dawit.
@@ -32,7 +27,5 @@
 - Learn about network security.
 - Build innovative technology solutions.
 
-\<p align="center"> \<i>"Dream big, stay curious, and keep connecting."\</i>
-\</p>
 
-\<h3 align="center">♡ Thank you for visiting my profile! ♡\</h3>
+                           ♡ Thank you for visiting my profile! 
